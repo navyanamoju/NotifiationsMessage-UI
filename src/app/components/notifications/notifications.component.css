@@ -1,0 +1,24 @@
+.notifications-container {
+  height: 100%;
+  background-color: #fbfcfd;
+  border: #807e7e .3px solid;
+}
+
+.list-group-item {
+  cursor: pointer;
+}
+
+
+:host ::ng-deep .dx-data-grid .custom-column .dx-header-cell {
+  background-color: #f0f8ff;
+  font-weight: bold; 
+}
+.custom-switch {
+  width: 80px;  
+  height: 30px; 
+}
+
+:host ::ng-deep .dx-data-row.dx-selection {
+  background-color: #8ebff3 !important; 
+  color: #000; 
+}
